@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.neoman",
   "repo": "NDesumeur/neodex-plugin-neoman",
-  "version": "1.3.0",
-  "sha256": "8ecbcd58730b6430aee2858077404f2e7c9a3e011d3bb765a5c1bd44dc519534",
-  "approvedAt": "2026-11-25T17:16:44.601Z",
+  "version": "1.3.1",
+  "sha256": "c4f19e30754ad4c4e3f6c0d0a2ce898fd5609d5dac6a02266c98fc3f3f578fde",
+  "approvedAt": "2026-12-03T13:21:55.321Z",
   "neobase": ">=4.0.0",
-  "signature": "OR90hMIcbL/+kwA/ZqhrNElczq+S6KoThwLHpF6LjyMgS29p1HR+2V7tLTwjukJsi/zvzeHI/GlCeYbC9z+sAA=="
+  "signature": "7r3iLrQ6ayPBSQXxD/JM1tYHqc5vaG5A9VWRu/mq76D4t0aOSdoeyZKnJK1ytyn/BsrCNVX9fvXHM0MEJU7lCg=="
 }
